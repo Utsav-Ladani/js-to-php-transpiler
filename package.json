@@ -1,0 +1,22 @@
+{
+  "name": "js-to-php-transpiler",
+  "version": "1.0.1",
+  "description": "A simple transpiler that converts JavaScript code to PHP.",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "js2php": "./src/cli.js"
+  },
+  "keywords": [
+    "js-to-php",
+    "react",
+    "ssr"
+  ],
+  "author": "Utsav Ladani",
+  "license": "MIT",
+  "dependencies": {
+    "@babel/parser": "^7.28.5",
+    "@babel/traverse": "^7.28.5",
+    "yargs": "^18.0.0"
+  }
+}
